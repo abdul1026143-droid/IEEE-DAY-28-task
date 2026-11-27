@@ -1,0 +1,39 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Persistent Task List</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+
+        <h1>My Task List</h1>
+        <p class="subtitle">Manage your to do list here.</p>
+
+        <form id="taskForm">
+            <input
+                type="text"
+                id="taskInput"
+                placeholder="Enter a new task..."
+                required
+            >
+
+            <button type="submit">Add Task</button>
+        </form>
+
+        <ul id="taskList"></ul>
+
+        <p id="taskCount">0 tasks</p>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
